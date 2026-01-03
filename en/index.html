@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Budiarto | Profesional Perhotelan</title>
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="description" content="Budiarto adalah profesional perhotelan yang membantu individu dan bisnis hospitality berkembang melalui kepemimpinan, strategi, dan personal branding.">
+  <link rel="alternate" hreflang="id" href="https://domainlu.com/profile.html">
+  <link rel="alternate" hreflang="en" href="https://domainlu.com/en/profile.html">
+  <link rel="alternate" hreflang="id" href="https://domainlu.com/profile.html">
+  <link rel="alternate" hreflang="en" href="https://domainlu.com/en/profile.html">
+  <link rel="icon" href="/favicon.ico">
+
+<meta property="og:title" content="Budiarto | Profesional Perhotelan">
+<meta property="og:description" content="Personal branding Budiarto — profesional perhotelan, mentor industri, dan konsultan hospitality.">
+<meta property="og:image" content="https://domainkamu.com/og.jpg"> <!-- GANTI -->
+<meta property="og:url" content="https://domainkamu.com"> <!-- GANTI -->
+<meta property="og:type" content="website">
+
+</head>
+<body>
+
+<header class="navbar">
+  <div class="lang-switch">
+  <a href="/" class="active">ID</a>
+  <a href="/en/">EN</a>
+  </div>
+
+  <div class="logo">Budiarto</div>
+  <button class="menu-toggle" id="menuToggle">☰</button>
+  <nav id="navMenu">
+    <a href="index.html">Beranda</a>
+    <a href="profile.html">Profil</a>
+    <a href="expertise.html">Keahlian</a>
+    <a href="insights.html">Insight</a>
+    <a href="contact.html">Kontak</a>
+  </nav>
+</header>
+
+
+<section class="hero">
+  <!-- GANTI FOTO -->
+  <img src="img/budiarto.jpeg" alt="Foto Budiarto" class="hero-img">
+  <div class="hero-text">
+    <h1>Budiarto</h1>
+    <h2>Profesional Perhotelan & Mentor Industri</h2>
+    <p>Saya membantu profesional dan bisnis perhotelan berkembang melalui kepemimpinan, strategi, dan personal branding.</p>
+    <a href="profile.html" class="btn">Lihat Profil</a>
+  </div>
+</section>
+
+<section class="values">
+  <div class="value">Pengalaman 30+ Tahun</div> <!-- GANTI -->
+  <div class="value">Pembicara & Trainer</div>
+  <div class="value">Konsultan Pajak</div>
+</section>
+
+<section class="services">
+  <h2>Layanan</h2>
+  <div class="service-grid">
+    <div class="card">
+      <img src="img/placeholder1.jpeg">
+      <h3>Pelatihan Kepemimpinan</h3>
+    </div>
+    <div class="card">
+      <img src="img/placeholder2.jpg">
+      <h3>Konsultasi Operasional Hotel</h3>
+    </div>
+    <div class="card">
+      <img src="img/placeholder3.jpg">
+      <h3>Konsultan Pajak</h3>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials">
+  <h2>Apa Kata Mereka</h2>
+  <div class="testimonial-grid">
+    <div class="card">
+      <p>"Budiarto membantu tim kami membangun budaya layanan yang lebih kuat."</p>
+      <strong>— Owner, Hotel Regrantris Malioboro</strong>
+    </div>
+    <div class="card">
+      <p>"Pendekatan yang membumi, praktis, dan relevan dengan industri."</p>
+      <strong>— HR Director, Hospitality Group</strong>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>© 2026 Budiarto</p>
+</footer>
+
+</body>
+
+<script>
+      const toggle = document.getElementById('toggleDark');
+  toggle.onclick = () => {
+    document.body.classList.toggle('dark');
+    localStorage.theme = document.body.classList.contains('dark') ? 'dark' : 'light';
+  };
+
+  if (localStorage.theme === 'dark') {
+    document.body.classList.add('dark');
+  }
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  });
+
+  document.querySelectorAll('.card, .value, .hero-text').forEach(el => {
+    el.classList.add('fade');
+    observer.observe(el);
+  });
+
+  const menuToggle = document.getElementById('menuToggle');
+  const navMenu = document.getElementById('navMenu');
+
+  menuToggle.onclick = () => navMenu.classList.toggle('open');
+</script>
+
+</html>

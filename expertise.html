@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Keahlian</title>
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="description" content="Budiarto adalah profesional perhotelan yang membantu individu dan bisnis hospitality berkembang melalui kepemimpinan, strategi, dan personal branding.">
+<link rel="icon" href="/favicon.ico">
+
+<meta property="og:title" content="Budiarto | Profesional Perhotelan">
+<meta property="og:description" content="Personal branding Budiarto — profesional perhotelan, mentor industri, dan konsultan hospitality.">
+<meta property="og:image" content="https://domainkamu.com/og.jpg"> <!-- GANTI -->
+<meta property="og:url" content="https://domainkamu.com"> <!-- GANTI -->
+<meta property="og:type" content="website">
+
+</head>
+<body>
+
+<header class="navbar"><a href="index.html" class="back-home">← Kembali ke Beranda</a>
+</header>
+
+<!-- <nav class="breadcrumb">
+  <a href="index.html">Beranda</a> / <span>Profil</span>
+</nav> -->
+
+<section class="page-hero">
+  <img src="img/placeholder1.jpeg" alt="Pelatihan dan konsultasi hospitality">
+</section>
+
+
+<section class="content expertise">
+  <h1>Keahlian & Layanan Profesional</h1>
+  <p class="lead">
+    Pendampingan strategis untuk individu dan organisasi yang ingin tumbuh secara sehat, berkelanjutan, dan patuh.
+  </p>
+
+  <div class="service-grid">
+    <div class="card">
+      <h3>Pelatihan Kepemimpinan</h3>
+      <p>Pelatihan kepemimpinan dirancang untuk membantu para pemimpin dan calon pemimpin
+mengembangkan pola pikir strategis, komunikasi yang efektif, serta kemampuan pengambilan keputusan
+yang berdampak positif bagi tim dan organisasi.
+
+Program ini tidak hanya berfokus pada teori, tetapi juga pada penerapan praktis dalam konteks kerja nyata,
+sehingga peserta dapat langsung mengaplikasikan pembelajaran ke dalam aktivitas sehari-hari.
+</p>
+    </div>
+
+    <div class="card">
+      <h3>Konsultasi Operasional Hotel</h3>
+      <p>Konsultasi Operasional Hotel
+
+Layanan ini membantu pemilik dan manajemen hotel dalam meninjau, menyempurnakan,
+dan mengoptimalkan proses operasional agar lebih efisien, konsisten, dan berorientasi pada pengalaman tamu.
+
+Fokus utama meliputi alur kerja operasional, koordinasi antar departemen, serta peningkatan kualitas layanan
+tanpa mengorbankan efisiensi biaya dan keberlanjutan jangka panjang.
+</p>
+    </div>
+
+    <div class="card">
+      <h3>Konsultasi Pajak</h3>
+      <p>Konsultasi Pajak
+
+Pendampingan dalam pengelolaan kewajiban pajak bagi individu maupun bisnis
+agar tetap patuh terhadap regulasi, terstruktur, dan minim risiko di kemudian hari.
+
+Layanan ini berfokus pada pemahaman situasi klien secara menyeluruh,
+memberikan arahan yang jelas, serta membantu klien merasa tenang dalam menjalankan kewajiban perpajakannya.
+</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>© 2026 Budiarto</p>
+</footer>
+
+</body>
+
+<script>
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  });
+
+  document.querySelectorAll('.card, .value, .hero-text').forEach(el => {
+    el.classList.add('fade');
+    observer.observe(el);
+  });
+</script>
+
+</html>

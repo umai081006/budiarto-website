@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Kontak</title>
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="description" content="Budiarto adalah profesional perhotelan yang membantu individu dan bisnis hospitality berkembang melalui kepemimpinan, strategi, dan personal branding.">
+<link rel="icon" href="/favicon.ico">
+
+<meta property="og:title" content="Budiarto | Profesional Perhotelan">
+<meta property="og:description" content="Personal branding Budiarto — profesional perhotelan, mentor industri, dan konsultan hospitality.">
+<meta property="og:image" content="https://domainkamu.com/og.jpg"> <!-- GANTI -->
+<meta property="og:url" content="https://domainkamu.com"> <!-- GANTI -->
+<meta property="og:type" content="website">
+
+</head>
+<body>
+
+<header class="navbar"><a href="index.html" class="back-home">← Kembali ke Beranda</a>
+</header>
+
+<section class="page-hero">
+  <img src="img/placeholder3.jpg" alt="Hubungi saya">
+</section>
+
+<!-- <nav class="breadcrumb">
+  <a href="index.html">Beranda</a> / <span>Profil</span>
+</nav> -->
+
+<section class="content contact">
+  <h1>Hubungi Saya</h1>
+  <p class="lead">
+    Silakan menghubungi saya untuk diskusi, konsultasi, atau kerja sama profesional.
+  </p>
+
+<!-- modify this form HTML and place wherever you want your form -->
+<form
+  class="contact-form"
+  action="https://formspree.io/f/xqeayzbg"
+  method="POST"
+>
+  <label>
+    Nama:
+    <input type="text" name="name">
+  </label>
+  <label>
+  <label>
+    Email:
+    <input type="email" name="email">
+  </label>
+  <label>
+    Pesan:
+    <textarea name="message"></textarea>
+  </label>
+  <!-- your other form fields go here -->
+  <button type="submit">Kirim</button>
+</form>
+
+  <p>Semua komunikasi dijaga secara profesional dan konfidensial.</p>
+</section>
+
+<footer class="footer">
+  <p>© 2026 Budiarto</p>
+</footer>
+
+</body>
+
+<script>
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  });
+
+  document.querySelectorAll('.card, .value, .hero-text').forEach(el => {
+    el.classList.add('fade');
+    observer.observe(el);
+  });
+</script>
+
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Insight</title>
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="description" content="Budiarto adalah profesional perhotelan yang membantu individu dan bisnis hospitality berkembang melalui kepemimpinan, strategi, dan personal branding.">
+  <link rel="alternate" hreflang="id" href="https://domainlu.com/profile.html">
+  <link rel="alternate" hreflang="en" href="https://domainlu.com/en/profile.html">
+  <link rel="alternate" hreflang="id" href="https://domainlu.com/profile.html">
+  <link rel="alternate" hreflang="en" href="https://domainlu.com/en/profile.html">
+  <link rel="icon" href="/favicon.ico">
+
+<meta property="og:title" content="Budiarto | Profesional Perhotelan">
+<meta property="og:description" content="Personal branding Budiarto — profesional perhotelan, mentor industri, dan konsultan hospitality.">
+<meta property="og:image" content="https://domainkamu.com/og.jpg"> <!-- GANTI -->
+<meta property="og:url" content="https://domainkamu.com"> <!-- GANTI -->
+<meta property="og:type" content="website">
+
+</head>
+<body>
+
+<header class="navbar"><div class="lang-switch">
+  <a href="/" class="active">ID</a>
+  <a href="/en/">EN</a>
+</div>
+<a href="index.html" class="back-home">← Kembali ke Beranda</a>
+</header>
+
+<section class="page-hero">
+  <img src="img/placeholder2.jpg" alt="Menulis dan refleksi">
+</section>
+
+
+<!-- <nav class="breadcrumb">
+  <a href="index.html">Beranda</a> / <span>Profil</span>
+</nav> -->
+
+<section class="content insights">
+  <h1>Insight & Tulisan</h1>
+  <p class="lead">
+    Catatan, refleksi, dan pemikiran saya seputar kepemimpinan, hospitality,
+    dan pengembangan diri.
+  </p>
+
+  <div class="article-list">
+    <div class="card">
+      <h3>Makna Layanan di Era Digital</h3>
+      <p>Bagaimana teknologi mengubah ekspektasi tamu.</p>
+    </div>
+
+    <div class="card">
+      <h3>Kepemimpinan yang Membumi</h3>
+      <p>Mengapa empati adalah skill paling penting di industri hospitality.</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="content insights">
+  <h1>Insight & Tulisan</h1>
+
+  <div class="article">
+    <img src="img/insight1.jpg" alt="">
+    <h2>Makna Layanan di Era Digital</h2>
+    <p>Teknologi mengubah cara tamu berinteraksi dengan hotel...</p>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>© 2026 Budiarto</p>
+</footer>
+
+
+</body>
+
+<script>
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  });
+
+  document.querySelectorAll('.card, .value, .hero-text').forEach(el => {
+    el.classList.add('fade');
+    observer.observe(el);
+  });
+</script>
+
+</html>
